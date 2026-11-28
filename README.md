@@ -1,1 +1,1 @@
-This Repo contains the AIML Lab Experiments
+Repo for AIML Lab Experiments
